@@ -1,0 +1,114 @@
+# Generic .gitignore for cross-platform development projects
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Icon?
+*.lnk
+
+# Logs and runtime files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.vscode/.env
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.next/
+out/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.whl
+venv/
+env/
+.venv/
+pip-wheel-metadata/
+htmlcov/
+.tox/
+.coverage
+pytest_cache/
+
+# Java / JVM
+*.class
+*.jar
+*.war
+*.ear
+*.rar
+*.log
+target/
+build/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse
+.settings/
+.metadata/
+*.tmp
+*.bak
+*.swp
+.recommenders/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# macOS
+*.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archives and packages
+*.zip
+*.tar.gz
+*.7z
+
+# Secrets and keys
+*.pem
+*.key
+*.p12
+
+# Misc
+coverage/
+reports/
+tmp/
+temp/
+*.local
+
+# Allow specific files (uncomment to enable)
+# !.env.example
